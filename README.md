@@ -1,1 +1,5 @@
-# Moscow-Secondary-apartment-price-analysis
+# Moscow-apartment-price-analysis
+Анализ стоимости недвижимости в Москве: что больше всего влияет на стоимость?
+Файл взят с открытого ресурса: https://www.kaggle.com/datasets/egorkainov/moscow-housing-price-dataset
+Проведена очистка датафрейма от дубликатов и пропусков
+Составлены графики для общей таблицы, общей таблицы без учета сильных выбросов, для датафреймов нового жилья и вторичного рынка с учетом средних показателей (взяты из интеренета и статьи https://t-j.ru/moscow-housing/?utm_referrer=https%3A%2F%2Fyandex.ru%2F)
